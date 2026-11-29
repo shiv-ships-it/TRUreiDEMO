@@ -1,0 +1,58 @@
+:root {
+  /* Ground */
+  --paper: #faf8f4;
+  --paper-2: #f3f0e9;
+  --surface: #ffffff;
+  --line: #e7e2d9;
+  --line-strong: #d5cfc3;
+  --line-hover: #b9b2a4;
+
+  /* Text */
+  --ink: #1b2430;
+  --muted: #5f6b7a;
+
+  /* Accent: forest teal */
+  --accent: #0f5c54;
+  --accent-hover: #0b4a44;
+  --tint: #e3f0ee;
+  --tint-2: #cfe5e1;
+
+  /* Status */
+  --success: #2e7d4f;
+  --success-bg: #e6f2ea;
+  --warn: #8a5a12;
+  --warn-bg: #fbf1dc;
+  --warn-line: #e8cf98;
+  --error: #b42318;
+  --error-bg: #fce9e7;
+
+  /* Data series: tints of the accent */
+  --c1: #0f5c54;
+  --c2: #3f8a80;
+  --c3: #7db0a8;
+  --c4: #b5d3ce;
+
+  /* Type */
+  --font-ui: 'Hanken Grotesk Variable', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Hanken Grotesk Variable', system-ui, sans-serif;
+  --t-xs: 0.75rem;
+  --t-sm: 0.8125rem;
+  --t-base: 0.9375rem;
+  --t-md: 1.0625rem;
+  --t-lg: 1.25rem;
+  --t-xl: 1.5rem;
+  --t-2xl: 1.875rem;
+
+  /* Shape and depth */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --shadow-1: 0 1px 2px rgba(27, 36, 48, 0.06), 0 4px 14px rgba(27, 36, 48, 0.05);
+  --shadow-pop: 0 10px 34px rgba(27, 36, 48, 0.16), 0 2px 6px rgba(27, 36, 48, 0.08);
+
+  /* Motion */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --bottom-bar: 0px;
+}

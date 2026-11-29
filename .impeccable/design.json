@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-29T17:53:10.082Z",
+  "title": "Design System: TRUrei REPS Tracker",
+  "extensions": {
+    "colorMeta": {
+      "forest-teal": {
+        "role": "primary",
+        "displayName": "Forest Teal",
+        "canonical": "#0f5c54",
+        "tonalRamp": [
+          "#06211e",
+          "#0b3b36",
+          "#0f5c54",
+          "#3f8a80",
+          "#7db0a8",
+          "#b5d3ce",
+          "#cfe5e1",
+          "#e3f0ee"
+        ]
+      },
+      "warm-paper": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "#faf8f4",
+        "tonalRamp": [
+          "#1b2430",
+          "#5f6b7a",
+          "#d5cfc3",
+          "#e7e2d9",
+          "#f3f0e9",
+          "#faf8f4",
+          "#fdfcfa",
+          "#ffffff"
+        ]
+      },
+      "slate-ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#1b2430",
+        "tonalRamp": [
+          "#0b0f14",
+          "#1b2430",
+          "#3a4554",
+          "#5f6b7a",
+          "#8a94a1",
+          "#b4bcc6",
+          "#d9dde2",
+          "#f0f2f4"
+        ]
+      },
+      "counted-green": {
+        "role": "status",
+        "displayName": "Counted Green",
+        "canonical": "#2e7d4f",
+        "tonalRamp": [
+          "#0f2b1b",
+          "#1a4a2e",
+          "#2e7d4f",
+          "#5a9f78",
+          "#8fc0a2",
+          "#bfdcc9",
+          "#e6f2ea",
+          "#f3f9f5"
+        ]
+      },
+      "amber-ink": {
+        "role": "status",
+        "displayName": "Not-Counted Amber",
+        "canonical": "#8a5a12",
+        "tonalRamp": [
+          "#2e1d04",
+          "#5a3a0a",
+          "#8a5a12",
+          "#b88a3a",
+          "#d6b068",
+          "#e8cf98",
+          "#fbf1dc",
+          "#fef9ee"
+        ]
+      },
+      "error-red": {
+        "role": "status",
+        "displayName": "Error Red",
+        "canonical": "#b42318",
+        "tonalRamp": [
+          "#3a0b07",
+          "#6e150e",
+          "#b42318",
+          "#d1584d",
+          "#e58b83",
+          "#f3bdb8",
+          "#fce9e7",
+          "#fef5f4"
+        ]
+      },
+      "hairline-hover": {
+        "role": "neutral",
+        "displayName": "Hairline Hover",
+        "canonical": "#b9b2a4",
+        "tonalRamp": [
+          "#3a3830",
+          "#6b665a",
+          "#8f897b",
+          "#b9b2a4",
+          "#d5cfc3",
+          "#e7e2d9",
+          "#f3f0e9",
+          "#faf8f4"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Marketing hero headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Marketing section titles, auth and onboarding headings."
+      },
+      "title": {
+        "displayName": "Page Title",
+        "purpose": "App screen titles in Hanken Grotesk."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default UI text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, tags, small buttons."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet",
+        "value": "0 1px 2px rgba(27,36,48,0.06), 0 4px 14px rgba(27,36,48,0.05)",
+        "purpose": "Ledger sheets, sample export, selected segment, address list, document card hover."
+      },
+      {
+        "name": "pop",
+        "value": "0 10px 34px rgba(27,36,48,0.16), 0 2px 6px rgba(27,36,48,0.08)",
+        "purpose": "Dialogs, popovers, toasts, mobile add button, auth demo flag."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Meter fills, row entrance, dialog (fade plus 12px rise) and toast transitions; 0.15s for hover state changes. All collapses under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tabs-to-rail",
+        "value": "640px"
+      },
+      {
+        "name": "sidebar",
+        "value": "1024px"
+      },
+      {
+        "name": "ledger-split",
+        "value": "900px"
+      },
+      {
+        "name": "auth-split",
+        "value": "1100px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single main action per view.",
+      "html": "<button class=\"ds-btn-primary\">Try the demo</button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 1.1rem;border:1px solid transparent;border-radius:10px;background:#0f5c54;color:#fff;font:600 0.9375rem/1 'Hanken Grotesk Variable',system-ui,sans-serif;cursor:pointer;transition:background-color .15s,transform .15s} .ds-btn-primary:hover{background:#0b4a44} .ds-btn-primary:active{transform:translateY(1px)} .ds-btn-primary:focus-visible{outline:2px solid #0f5c54;outline-offset:2px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Supporting actions beside a primary.",
+      "html": "<button class=\"ds-btn-secondary\">Export</button>",
+      "css": ".ds-btn-secondary{min-height:44px;padding:0 1.1rem;border:1px solid #d5cfc3;border-radius:10px;background:#fff;color:#1b2430;font:600 0.9375rem/1 'Hanken Grotesk Variable',system-ui,sans-serif;cursor:pointer;transition:background-color .15s} .ds-btn-secondary:hover{background:#f3f0e9} .ds-btn-secondary:focus-visible{outline:2px solid #0f5c54;outline-offset:2px}"
+    },
+    {
+      "name": "Text Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Standard 44px field with teal focus halo.",
+      "html": "<input class=\"ds-input\" placeholder=\"Description\">",
+      "css": ".ds-input{width:100%;min-height:44px;padding:0.6rem 0.8rem;border:1px solid #d5cfc3;border-radius:10px;background:#fff;color:#1b2430;font:inherit;transition:border-color .15s,box-shadow .15s} .ds-input::placeholder{color:#5f6b7a} .ds-input:hover{border-color:#b9b2a4} .ds-input:focus-visible{outline:none;border-color:#0f5c54;box-shadow:0 0 0 3px #cfe5e1}"
+    },
+    {
+      "name": "Status Tags",
+      "kind": "chip",
+      "refersTo": "tag-counted",
+      "description": "Counted and not-counted pills; status only.",
+      "html": "<span class=\"ds-tag ds-tag-ok\">Counts</span> <span class=\"ds-tag ds-tag-warn\">Does not count</span>",
+      "css": ".ds-tag{display:inline-flex;align-items:center;gap:.3rem;padding:.12rem .55rem;border-radius:999px;border:1px solid #e7e2d9;font:600 .75rem 'Hanken Grotesk Variable',system-ui,sans-serif;white-space:nowrap} .ds-tag-ok{background:#e6f2ea;border-color:#bfdcc9;color:#2e7d4f} .ds-tag-warn{background:#fbf1dc;border-color:#e8cf98;color:#8a5a12}"
+    },
+    {
+      "name": "Ledger Row",
+      "kind": "custom",
+      "refersTo": "ledger-sheet",
+      "description": "Signature ruled row: time, description, duration, status.",
+      "html": "<div class=\"ds-sheet\"><div class=\"ds-row\"><span class=\"ds-when\">Mon</span><span><b>Hardware store run</b><br><small>12 Oak St</small></span><span class=\"ds-dur\">1h 30m</span><span class=\"ds-tag\">Counts</span></div><div class=\"ds-row\"><span class=\"ds-when\">Sun</span><span><b>Spouse: repaint</b><br><small>12 Oak St</small></span><span class=\"ds-dur\">2h 00m</span><span class=\"ds-tag ds-tag-w\">Does not count</span></div></div>",
+      "css": ".ds-sheet{background:#fff;border:1px solid #e7e2d9;border-radius:16px;box-shadow:0 1px 2px rgba(27,36,48,.06),0 4px 14px rgba(27,36,48,.05);overflow:hidden;font-family:'Hanken Grotesk Variable',system-ui,sans-serif;color:#1b2430} .ds-row{display:grid;grid-template-columns:3.6rem 1fr auto auto;gap:.75rem;align-items:center;padding:.85rem 1.25rem;border-bottom:1px solid #e7e2d9} .ds-row:last-child{border-bottom:0} .ds-when,.ds-row small{color:#5f6b7a;font-size:.8125rem} .ds-dur{font-weight:600;font-variant-numeric:tabular-nums} .ds-tag{padding:.12rem .55rem;border-radius:999px;border:1px solid #bfdcc9;background:#e6f2ea;color:#2e7d4f;font:600 .75rem system-ui} .ds-tag-w{background:#fbf1dc;border-color:#e8cf98;color:#8a5a12}"
+    },
+    {
+      "name": "Hours Meter",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "Teal fill on a hairline track for progress to 750 hours.",
+      "html": "<div class=\"ds-meter-wrap\"><strong>412</strong> of 750 hours<div class=\"ds-meter\"><i style=\"width:55%\"></i></div></div>",
+      "css": ".ds-meter-wrap{font:400 1.0625rem 'Hanken Grotesk Variable',system-ui,sans-serif;color:#1b2430;display:grid;gap:.5rem} .ds-meter-wrap strong{font:700 1.75rem 'Bricolage Grotesque Variable',system-ui,sans-serif;letter-spacing:-.02em} .ds-meter{height:10px;background:#e7e2d9;border-radius:999px;overflow:hidden} .ds-meter i{display:block;height:100%;background:#0f5c54;border-radius:999px}"
+    },
+    {
+      "name": "Navigation Item",
+      "kind": "nav",
+      "refersTo": "button-quiet",
+      "description": "Sidebar item (icon rail hides the label; mobile uses bottom tabs).",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-item active\" href=\"#\">Overview</a><a class=\"ds-nav-item\" href=\"#\">Properties</a><a class=\"ds-nav-item\" href=\"#\">Entries</a><a class=\"ds-nav-item\" href=\"#\">Documents</a><a class=\"ds-nav-item\" href=\"#\">Settings</a></nav>",
+      "css": ".ds-nav{display:grid;gap:.25rem;width:200px;font-family:'Hanken Grotesk Variable',system-ui,sans-serif} .ds-nav-item{display:flex;align-items:center;min-height:48px;padding:0 .85rem;border-radius:10px;color:#5f6b7a;text-decoration:none;font-weight:600} .ds-nav-item:hover{background:rgba(27,36,48,.05);color:#1b2430} .ds-nav-item.active{background:#e3f0ee;color:#0f5c54} .ds-nav-item:focus-visible{outline:2px solid #0f5c54;outline-offset:2px}"
+    },
+    {
+      "name": "Option Row",
+      "kind": "custom",
+      "refersTo": "option-row",
+      "description": "Onboarding choice: art well, title, description, check when selected.",
+      "html": "<label class=\"ds-pick\"><span class=\"ds-art\"></span><span><strong>Single-family home</strong><br><small>One house, one tenant</small></span><span class=\"ds-check\">&#10003;</span></label>",
+      "css": ".ds-pick{position:relative;display:grid;grid-template-columns:64px 1fr;gap:1rem;align-items:center;min-height:84px;padding:.9rem 3rem .9rem .9rem;background:#fff;border:1px solid #0f5c54;box-shadow:0 0 0 1px #0f5c54;background:#e3f0ee;border-radius:16px;font-family:'Hanken Grotesk Variable',system-ui,sans-serif;color:#1b2430;cursor:pointer;width:380px;transition:border-color .15s,background-color .15s} .ds-pick:hover{border-color:#b9b2a4} .ds-art{width:64px;height:52px;border-radius:10px;background:#fff;border:1px solid #cfe5e1} .ds-pick small{color:#5f6b7a} .ds-check{position:absolute;right:1rem;top:50%;translate:0 -50%;width:22px;height:22px;border-radius:50%;background:#0f5c54;color:#fff;display:grid;place-items:center;font-size:12px}"
+    },
+    {
+      "name": "Voice Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Text field with a mic button inside; pulses red while listening.",
+      "html": "<div class=\"ds-mic-wrap\"><input class=\"ds-vin\" placeholder=\"What did you do?\"><button class=\"ds-mic\" aria-label=\"Dictate\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"9\" y=\"2\" width=\"6\" height=\"12\" rx=\"3\"/><path d=\"M5 11a7 7 0 0 0 14 0M12 18v4\"/></svg></button></div>",
+      "css": ".ds-mic-wrap{position:relative;width:320px;font-family:'Hanken Grotesk Variable',system-ui,sans-serif} .ds-vin{width:100%;min-height:44px;padding:.6rem 3.2rem .6rem .8rem;border:1px solid #d5cfc3;border-radius:10px;background:#fff;color:#1b2430;font:inherit} .ds-vin:hover{border-color:#b9b2a4} .ds-vin:focus-visible{outline:none;border-color:#0f5c54;box-shadow:0 0 0 3px #cfe5e1} .ds-mic{position:absolute;top:4px;right:4px;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#5f6b7a;display:grid;place-items:center;cursor:pointer} .ds-mic:hover{background:#f3f0e9;color:#1b2430}"
+    },
+    {
+      "name": "Document Card",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Thumbnail or file-type tile, name, meta; the one card grid.",
+      "html": "<div class=\"ds-doc\"><div class=\"ds-tile\">PDF</div><div class=\"ds-doc-b\"><b>Closing statement.pdf</b><small>12 Oak St, 240 KB</small></div></div>",
+      "css": ".ds-doc{width:220px;background:#fff;border:1px solid #e7e2d9;border-radius:16px;overflow:hidden;font-family:'Hanken Grotesk Variable',system-ui,sans-serif;color:#1b2430;cursor:pointer;transition:border-color .15s,box-shadow .15s} .ds-doc:hover{border-color:#b9b2a4;box-shadow:0 1px 2px rgba(27,36,48,.06),0 4px 14px rgba(27,36,48,.05)} .ds-tile{aspect-ratio:4/3;display:grid;place-content:center;background:#e3f0ee;color:#0f5c54;font-weight:700;font-size:.8125rem;letter-spacing:.05em;border-bottom:1px solid #e7e2d9} .ds-doc-b{display:grid;gap:.2rem;padding:.85rem .95rem 1rem} .ds-doc small{color:#5f6b7a;font-size:.8125rem}"
+    },
+    {
+      "name": "Time Field Toggle",
+      "kind": "custom",
+      "refersTo": "input",
+      "description": "Full-width Duration | Start / End segmented control from the Add entry modal.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">Duration</button><button aria-pressed=\"false\">Start / End</button></div>",
+      "css": ".ds-seg{display:flex;width:340px;gap:2px;padding:3px;background:#f3f0e9;border:1px solid #e7e2d9;border-radius:10px} .ds-seg button{flex:1;min-height:44px;border:0;border-radius:8px;background:transparent;color:#5f6b7a;font:600 .8125rem 'Hanken Grotesk Variable',system-ui,sans-serif;cursor:pointer} .ds-seg button[aria-pressed=true]{background:#fff;color:#1b2430;box-shadow:0 1px 2px rgba(27,36,48,.06),0 4px 14px rgba(27,36,48,.05)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Ledger You Can Write In",
+    "overview": "The system is a bookkeeper's page made interactive: warm paper ground, white sheets ruled with hairlines, slate ink, and one saturated colour, forest teal. Lists are ruled rows rather than cards. Hours are the subject, so figures are tabular and status is the only thing allowed to change colour. The tone is calm, plain-spoken and honest about what it does not know. Marketing is Persuade mode (large Bricolage headlines, live sample ledger, one teal close field); the app is Operate mode (Hanken throughout, dense and quiet, 44px targets).",
+    "keyCharacteristics": [
+      "Warm paper ground with white ledger sheets and hairline rules.",
+      "Forest teal is the only saturated colour; amber, green and red appear only to mean status.",
+      "Rows and ruled lines carry lists; panels group summaries; image-led records (documents) are the one card grid.",
+      "Tabular figures wherever hours appear.",
+      "One responsive navigation of five items (Overview, Properties, Entries, Documents, Settings) that changes form by breakpoint.",
+      "Near-flat depth: one faint shadow on sheets, a larger one only on floating layers.",
+      "Forms are centred modals, not side drawers; they become bottom sheets on phones."
+    ],
+    "rules": [
+      {
+        "name": "The Status-Only Rule",
+        "body": "Green, amber and red mean counted, not counted, and error. They never decorate, status is paired with a label or icon, and the required-field asterisk is ink, not red, because \"required\" is not an error.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Voice Rule",
+        "body": "Teal is the only saturated hue. The large teal fields are the marketing close and the wide auth side panel.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Hours Rule",
+        "body": "Any number a user adds up (hours, durations, totals) uses tabular figures.",
+        "section": "typography"
+      },
+      {
+        "name": "The Display Stays Home Rule",
+        "body": "Bricolage is for marketing headlines, auth and onboarding headings, the wordmark and the hours total in the sample ledger. App page content, modals and forms are Hanken.",
+        "section": "typography"
+      },
+      {
+        "name": "The Rule-Before-Shadow Rule",
+        "body": "Separate with a hairline first; reach for a shadow only when a layer actually floats. Selected options use a 1px teal ring, not a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do express lists as ruled rows with tabular numbers; use panels for grouped summaries and cards only where an image or file thumbnail leads (documents).",
+      "Do reserve green, amber and red for counted, not counted and error, with a text or icon label; keep the required asterisk in ink.",
+      "Do keep teal as the only saturated hue and draw data series from its tints.",
+      "Do use centred modals for create and edit flows, titled by small uppercase sections, with the primary action in the sticky footer.",
+      "Do keep touch targets at 44px or more and respect reduced motion (all animation collapses).",
+      "Do use Bricolage for marketing headlines, auth and onboarding headings and the wordmark; Hanken everywhere else.",
+      "Do label all sample data as sample and use cautious, plain tax wording."
+    ],
+    "donts": [
+      "Don't use cards in an equal-icon grid or a split headline-left, screenshot-right hero; the sample ledger is the hero.",
+      "Don't use colour alone for status or add decorative gradients or extra accent hues.",
+      "Don't use shadows for separation at rest; hairline first.",
+      "Don't present estimates as tax advice or invent testimonials, logos or usage figures."
+    ],
+    "knownDrift": [
+      "Auth side panel: radial gradient, off-token #1b7a70, 24px radius, placeholder testimonial (marked TODO in source), no weekly-hours chart in the current build.",
+      "Off-token literals: #bfdcc9, #c3dedb, #d3ebe7, #9fe0d6, scattered #fff.",
+      "Literal font sizes bypassing --t-*: 2.5rem, 1.375rem, 1.5rem, 1.75rem, 2.2rem, 0.875rem, 1rem.",
+      "Unused dialog.drawer CSS remains."
+    ]
+  }
+}
