@@ -15,6 +15,7 @@ React + TypeScript + Vite, React Router, plain CSS. Front-end-only demo: no back
 - `fflate` builds the "download all as zip" file.
 - Web only for the demo; a native or installable app is a later decision.
 - Deferred: AI document Q&A (Nugen), smart search, calendar integration, a real backend.
+- Open claim: the login and signup panel badge says "AI-powered REPS tracking" at the owner's choice, but no AI feature ships yet (only the browser's voice dictation). Revisit before any public launch: either ship an AI feature or soften the wording.
 
 ## Demo Purpose
 

@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
-import { Ban, Clock, Download, Eye, EyeOff, Files, ShieldCheck } from 'lucide-react'
+import { Ban, Download, Eye, EyeOff, Files, ShieldCheck, Sparkles } from 'lucide-react'
 import { FieldError, Logo, useToast } from '../components/ui'
 import { useStore } from '../store'
 
@@ -48,7 +48,7 @@ function YearBars() {
 function SidePanel() {
   return (
     <aside className="auth-side" aria-label="About the product">
-      <span className="brand-badge brand-badge-lg"><Clock size={15} aria-hidden="true" /> Built for REPS tracking</span>
+      <span className="brand-badge brand-badge-lg"><Sparkles size={15} aria-hidden="true" /> AI-powered REPS tracking</span>
 
       <YearBars />
 
@@ -111,7 +111,7 @@ export default function Auth({ mode }: { mode: 'login' | 'signup' }) {
       <main className="auth-main">
         <div className="auth-card">
           <Logo />
-          <span className="brand-badge brand-badge-sm"><Clock size={14} aria-hidden="true" /> Built for REPS tracking</span>
+          <span className="brand-badge brand-badge-sm"><Sparkles size={14} aria-hidden="true" /> AI-powered REPS tracking</span>
           <div className="auth-head">
             <h1>{isLogin ? 'Welcome back' : 'Create your account'}</h1>
             <p className="auth-sub">
